@@ -19,3 +19,12 @@ If you can't use git for some reason, you can download the tar or zip file inste
 
 downloaded from:
 http://vmware.github.io/pyvmomi-community-samples/
+
+i have a personal copy uploaded here: 
+https://github.com/ajaypai1971/paiajay/blob/master/vmware-pyvmomi-community-samples-39bd955.zip
+
+Note:
+sometimes in the vmware python script you will see statements like "from tools import tasks" and/or "from tools import pchelper"
+for taht to work you will need to unzip above zip file and copy the tools folder to your python install site-packages folder. 
+default install is:"C:\Users\<username>\AppData\Local\Programs\Python\Python36\Lib\site-packages"
+
